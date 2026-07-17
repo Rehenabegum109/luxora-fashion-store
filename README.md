@@ -1,7 +1,7 @@
 # LUXORA - Fashion Store
 
 ## Live Demo
-https://your-vercel-link.vercel.app
+https://luxora-fashion-store-xi.vercel.app
 
 ## GitHub Repository
 https://github.com/Rehenabegum109/luxora-fashion-store
