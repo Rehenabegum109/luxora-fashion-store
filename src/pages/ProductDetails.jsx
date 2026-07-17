@@ -3,7 +3,7 @@ import { useState } from "react";
 import { useParams, Link } from "react-router-dom";
 import { FaStar, FaHeart, FaTruck, FaShieldAlt, FaUndoAlt } from "react-icons/fa";
 import { toast } from "react-toastify";
-import products from "../data/products";
+import products from "../Data/products";
 import { useCart } from "../Context/CartContext";
 
 const ProductDetails = () => {

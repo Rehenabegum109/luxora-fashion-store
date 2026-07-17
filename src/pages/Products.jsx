@@ -1,7 +1,7 @@
 
 import { useEffect, useMemo, useState } from "react";
 import { motion } from "framer-motion";
-import products from "../data/products";
+import products from "../Data/Products";
 import ProductCard from "../components/ProductCard";
 
 const categories = [
