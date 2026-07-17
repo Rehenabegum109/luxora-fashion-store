@@ -4,6 +4,7 @@ import { FaTrash, FaPlus, FaMinus } from "react-icons/fa";
 import { useCart } from "../Context/CartContext";
 
 
+
 const Cart = () => {
   const {
     cart,

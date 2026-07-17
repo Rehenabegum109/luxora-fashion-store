@@ -3,8 +3,9 @@ import { useState } from "react";
 import { useParams, Link } from "react-router-dom";
 import { FaStar, FaHeart, FaTruck, FaShieldAlt, FaUndoAlt } from "react-icons/fa";
 import { toast } from "react-toastify";
-import products from "../Data/products";
 import { useCart } from "../Context/CartContext";
+import products from "../Data/Products";
+
 
 const ProductDetails = () => {
   const { id } = useParams();

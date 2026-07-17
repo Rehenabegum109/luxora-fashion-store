@@ -2,10 +2,11 @@ import { Routes, Route } from "react-router-dom";
 import MainLayout from "../Layouts/MainLayout";
 import Home from "../pages/Home";
 import Products from "../pages/Products";
-import ProductDetails from "../pages/ProductDetails";
+
 import Cart from "../pages/Cart";
 import NotFound from "../pages/NotFound";
 import ScrollToTop from "../Components/ScrollToTop";
+import ProductDetails from "../pages/ProductDetails";
 
 
 
